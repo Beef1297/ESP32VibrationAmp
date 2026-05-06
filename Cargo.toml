@@ -1,0 +1,16 @@
+[package]
+name = "esp32-amp-controller"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "esp32-amp-controller"
+path = "src/main.rs"
+
+[dependencies]
+eframe = "0.31"
+egui = "0.31"
+serialport = "4"
+
+[profile.release]
+opt-level = 3

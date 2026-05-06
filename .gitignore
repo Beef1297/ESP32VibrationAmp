@@ -1,0 +1,2 @@
+# target is redirected to C:\Users\ushiyama\rust-target via .cargo/config.toml
+/target
